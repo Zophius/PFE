@@ -1,0 +1,15 @@
+flask>=3.0.0
+flask-socketio>=5.3.0
+joblib>=1.4.0
+numpy>=1.26.0
+pandas>=2.2.0
+requests>=2.31.0
+scikit-learn>=1.4.0
+scapy>=2.5.0
+cicflowmeter
+
+gymnasium>=0.29.0
+pymetasploit3>=1.0.0
+stable-baselines3>=2.3.0
+tensorboard>=2.14.0
+# PyTorch (required by stable-baselines3)
